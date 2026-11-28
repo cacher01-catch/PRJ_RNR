@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root{--orange:#ff9f43;--orange-dark:#ed8526;--cream:#fffaf2;--dark:#25231f;--muted:#77736b;--line:#eee7dc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--dark);font-family:'Outfit',sans-serif;overflow-x:hidden}
+a{color:inherit}
+.site-nav{height:82px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;background:var(--orange);position:relative;z-index:5}
+.logo{text-decoration:none;font:700 17px 'DM Mono',monospace;letter-spacing:1.5px;white-space:nowrap}
+.logo span{color:var(--cream)}
+.nav-links{display:flex;gap:32px}
+.nav-links a{text-decoration:none;font-size:14px;font-weight:600;transition:opacity .2s}
+.nav-links a:hover{opacity:.55}
+.nav-cta{background:var(--dark);color:#fff;text-decoration:none;padding:12px 22px;border-radius:30px;font-size:13px;font-weight:600;transition:.2s}
+.nav-cta:hover,.button:hover{transform:translateY(-3px)}
+.hero{min-height:650px;padding:90px 10%;background:var(--orange);position:relative;display:flex;align-items:center;overflow:hidden}
+.hero-copy{max-width:650px;position:relative;z-index:2}
+.eyebrow,.section-label,.step-number,.hero-footnote,.hero-index{font:500 11px 'DM Mono',monospace;letter-spacing:2.5px}
+.eyebrow{margin-bottom:22px}
+.hero h1{font-size:clamp(58px,8vw,105px);line-height:.91;letter-spacing:-5px;font-weight:800}
+.hero h1 span{color:var(--cream)}
+.hero-description{margin-top:28px;max-width:470px;font-size:16px;line-height:1.85;color:#493a2c}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
+.button{display:inline-flex;align-items:center;gap:22px;text-decoration:none;padding:15px 24px;border-radius:32px;font-size:14px;font-weight:700;transition:.22s}
+.button-dark{background:var(--dark);color:#fff}
+.button-outline{border:1px solid var(--dark);color:var(--dark)}
+.button span{font-size:18px}
+.hero-footnote{font-size:9px;margin-top:42px;letter-spacing:1.5px}
+.hero-art{position:absolute;right:7%;bottom:0;width:min(39%,470px);height:90%;display:flex;align-items:flex-end;justify-content:center}
+.hero-art img{width:100%;height:100%;object-fit:contain;object-position:bottom;position:relative;z-index:1;animation:float 4s ease-in-out infinite}
+.art-sun{position:absolute;width:85%;aspect-ratio:1;border-radius:50%;background:#ffd18d;bottom:7%;right:0}
+.art-note{position:absolute;z-index:2;font:500 11px 'DM Mono',monospace;letter-spacing:1px}
+.note-one{top:22%;right:0;background:var(--cream);padding:12px 16px;border-radius:30px;transform:rotate(7deg)}
+.note-two{top:35%;left:0;font-size:35px}
+.hero-index{position:absolute;right:8%;top:45px}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.ticker{height:48px;background:var(--dark);color:var(--cream);display:flex;align-items:center;overflow:hidden;white-space:nowrap;font:11px 'DM Mono',monospace;letter-spacing:2px}
+.ticker span{animation:marquee 24s linear infinite}
+@keyframes marquee{to{transform:translateX(-35%)}}
+.section{padding:110px 10%}
+.section-intro{max-width:720px}
+.section-label{color:var(--orange-dark);margin-bottom:18px}
+.section-intro h2,.mission-copy h2,.closing-cta h2{font-size:clamp(38px,5vw,64px);line-height:1.04;letter-spacing:-2px}
+h2 em{font-family:Georgia,serif;font-weight:400;color:var(--orange-dark)}
+.section-description{max-width:570px;color:var(--muted);font-size:16px;line-height:1.8;margin-top:22px}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:55px}
+.step-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:17px 17px 27px;transition:.25s}
+.step-card:hover{transform:translateY(-7px);box-shadow:0 16px 36px #0000000d}
+.step-image{height:205px;border-radius:12px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.step-image img{width:85%;height:85%;object-fit:contain}
+.image-peach{background:#ffe8d2}.image-yellow{background:#fff0c8}.image-green{background:#e5eddb}
+.step-number{color:var(--orange-dark);font-size:10px;margin:25px 5px 10px}
+.step-card h3{font-size:22px;margin:0 5px 9px}
+.step-card p:last-child{font-size:14px;color:var(--muted);line-height:1.75;margin:0 5px}
+.mission-section{background:#292722;color:#fff;padding:95px 10%;display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+.mission-art{background:#37342e;border-radius:22px;min-height:350px;display:flex;align-items:center;justify-content:center;padding:25px}
+.mission-art img{width:100%;max-height:330px;object-fit:contain}
+.mission-copy .section-label{color:var(--orange)}
+.mission-copy h2{margin-bottom:22px}
+.mission-copy h2 em{color:var(--orange)}
+.mission-copy>p:not(.section-label){max-width:480px;color:#c2bdb3;line-height:1.9;font-size:15px}
+.text-link{display:inline-flex;gap:18px;margin-top:30px;text-decoration:none;color:var(--orange);font-weight:600;border-bottom:1px solid #ff9f4370;padding-bottom:8px}
+.closing-cta{position:relative;text-align:center;padding:100px 20px 110px;overflow:hidden}
+.closing-cta h2{font-size:clamp(42px,6vw,72px);margin-bottom:28px}
+.closing-mascot{position:absolute;width:125px;right:10%;bottom:-8px;opacity:.9}
+footer{background:var(--orange);padding:30px 8%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+footer p{font:10px 'DM Mono',monospace;letter-spacing:1px}
+.auth-page{min-height:100vh;background:var(--orange);display:grid;grid-template-columns:1fr 1fr}
+.auth-side{padding:55px 10%;display:flex;flex-direction:column;justify-content:space-between}
+.auth-side h1{font-size:clamp(45px,6vw,76px);line-height:.98;letter-spacing:-3px;margin-top:45px}
+.auth-side h1 em{font-family:Georgia,serif;color:var(--cream);font-weight:400}
+.auth-side>p{font:10px 'DM Mono',monospace;letter-spacing:1.5px}
+.auth-art{width:min(75%,390px);align-self:center;margin:25px auto}
+.auth-panel{background:var(--cream);padding:55px clamp(25px,7vw,100px);display:flex;align-items:center;justify-content:center}
+.auth-form-wrap{width:100%;max-width:440px}
+.back-link{text-decoration:none;color:var(--muted);font-size:13px}
+.auth-form-wrap h2{font-size:38px;letter-spacing:-1px;margin-top:38px}
+.auth-subtitle{color:var(--muted);font-size:14px;line-height:1.6;margin:8px 0 26px}
+.form-label{display:block;font:10px 'DM Mono',monospace;letter-spacing:1.3px;margin:18px 0 8px}
+.auth-input,.auth-select{width:100%;padding:14px 15px;border:1px solid #e4ddd1;background:#fff;border-radius:10px;font:14px 'Outfit',sans-serif;color:var(--dark);outline:none}
+.auth-input:focus,.auth-select:focus{border-color:var(--orange-dark);box-shadow:0 0 0 3px #ff9f4320}
+.role-options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.role-option{border:1px solid #e4ddd1;border-radius:10px;padding:13px;background:#fff;cursor:pointer;font:600 13px 'Outfit',sans-serif}
+.role-option.active{border-color:var(--orange-dark);background:#fff1df}
+.submit-button{width:100%;border:0;background:var(--dark);color:#fff;padding:16px;border-radius:30px;font:700 14px 'Outfit',sans-serif;margin-top:25px;cursor:pointer;transition:.2s}
+.submit-button:hover{background:#403c35;transform:translateY(-2px)}
+.form-message{font-size:12px;line-height:1.6;margin-top:15px;color:#9a4c20}
+.form-note{font-size:11px;color:var(--muted);line-height:1.6;margin-top:16px}
+@media(max-width:850px){.nav-links{display:none}.hero{padding:80px 8% 300px;min-height:760px}.hero-art{width:280px;height:310px;right:7%}.hero h1{letter-spacing:-3px}.steps-grid{grid-template-columns:1fr}.step-image{height:230px}.mission-section{grid-template-columns:1fr;padding:75px 8%}.mission-art{min-height:260px}.section{padding:80px 8%}.auth-page{grid-template-columns:1fr}.auth-side{min-height:260px;padding:30px 8%}.auth-side h1{font-size:48px;margin:25px 0}.auth-art{display:none}.auth-side>p{display:none}.auth-panel{padding:45px 8%}}
+@media(max-width:480px){.site-nav{height:70px;padding:0 5%}.logo{font-size:13px}.nav-cta{padding:10px 14px;font-size:12px}.hero{padding-left:7%;padding-right:7%}.hero h1{font-size:57px}.hero-description{font-size:14px}.hero-index{right:7%}.closing-mascot{width:80px;right:2%}footer{padding:25px 7%}}

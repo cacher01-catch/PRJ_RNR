@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create an account | Project Reindeer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script defer src="js/register.js"></script>
+</head>
+<body class="auth-page">
+  <aside class="auth-side">
+    <a class="logo" href="index.html">PROJECT REINDEER<span>.</span></a>
+    <div>
+      <p class="eyebrow">A BETTER WAY TO CONNECT.</p>
+      <h1>Your next<br>conversation<br>starts <em>here.</em></h1>
+      <img class="auth-art" src="images/reindeer-mascot.svg" alt="Project Reindeer mascot">
+    </div>
+    <p>MADE TO CONNECT. © 2026</p>
+  </aside>
+  <main class="auth-panel">
+    <div class="auth-form-wrap">
+      <a class="back-link" href="index.html">← Back to home</a>
+      <h2>Create your account.</h2>
+      <p class="auth-subtitle">Join Project Reindeer and make communication a little less complicated.</p>
+      <form id="register-form">
+        <span class="form-label">I'M JOINING AS A...</span>
+        <div class="role-options">
+          <button class="role-option active" type="button" data-role="student">Student</button>
+          <button class="role-option" type="button" data-role="professor">Professor</button>
+        </div>
+        <label class="form-label" for="full-name">YOUR NAME</label>
+        <input class="auth-input" id="full-name" name="full-name" type="text" placeholder="Your full name" autocomplete="name" required>
+        <label class="form-label" for="email">EMAIL ADDRESS</label>
+        <input class="auth-input" id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label class="form-label" for="password">PASSWORD</label>
+        <input class="auth-input" id="password" name="password" type="password" placeholder="At least 8 characters" minlength="8" autocomplete="new-password" required>
+        <label class="form-label" for="avatar">PROFILE IMAGE (OPTIONAL)</label>
+        <input class="auth-input" id="avatar" name="avatar" type="file" accept="image/*">
+        <button class="submit-button" type="submit">Create account ↗</button>
+        <p class="form-message" id="form-message" role="status"></p>
+      </form>
+      <p class="form-note">Already registered? Sign-in functionality can be added alongside your Supabase project. Your account details are only saved once Supabase is configured below.</p>
+    </div>
+  </main>
+</body>
+</html>
